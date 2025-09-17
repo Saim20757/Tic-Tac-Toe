@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Tic TAc Toe</string>
+    <string name="heading">Welcome to Tic-Tac-Toe</string>
+    <string name="grid">Our main Grid</string>
+    <string name="key">Created By-Saim</string>
+
+</resources>
